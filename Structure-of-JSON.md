@@ -72,7 +72,7 @@ For more info on Draft.js and what `blocks` and `entityMap` are, [click here](#D
   }
 ```
 
-### `coverImage` : `String`
+### `coverImage` : `String ( URL )`
 
 Every adventure will have a cover image. For now, we are storing a URL string that links to the picture the author would like to use for their adventure.
 
@@ -82,7 +82,7 @@ Every adventure will have a cover image. For now, we are storing a URL string th
 coverImage : "https://i.imgur.com/A72umQC.jpg"
 ```
 
-### `firstPartId` : `string(uuid)`
+### `firstPartId` : `String ( uuid )`
 
 When the author selects an entry point for their adventure from the Blurb screen, the `uuid` of that `storyPart` is stored as the value to `firstPartId` as a string
 
@@ -112,7 +112,7 @@ genre : {
 }
 ```
 
-### `published?` : `Date`
+### `published?` : `String ( Date )`
 
 An author may choose to _publish_ their adventure, i.e. make it available for consumption to readers. Until it is published, each adventure is considered a _draft_.
 
